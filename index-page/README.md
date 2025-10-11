@@ -266,7 +266,7 @@ The development server supports **Hot Module Replacement (HMR)**
 
 <br><br>
 
-### Abhishek Kumar
+### Abhishek Nishad
 
 [![GitHub](https://img.shields.io/badge/GitHub-Abhishek88788-181717?style=for-the-badge&logo=github)](https://github.com/Abhishek88788)
 [![Profile](https://img.shields.io/badge/View_Profile-0366d6?style=for-the-badge&logo=github)](https://github.com/Abhishek88788)
